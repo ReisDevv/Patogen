@@ -1,0 +1,715 @@
+{
+ "fonte": "COVISA/SMS-SP, boletim SE 46/2026",
+ "url": "https://prefeitura.sp.gov.br/documents/d/saude/boletimarbo-se46_27nov26-pdf",
+ "se": 46,
+ "ano": 2026,
+ "publicado_em": "2026-11-30",
+ "periodo": "15/11 a 21/11",
+ "dados_ate": "2026-11-27",
+ "extraido_em": "2026-12-02T02:09:23+00:00",
+ "doencas": {
+  "dengue": {
+   "total": 11070,
+   "em_investigacao": 33,
+   "anos_no_quadro": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "distritos": {
+    "agua-rasa": {
+     "casos_ano": 35,
+     "inc100k_ano": 42.9
+    },
+    "alto-de-pinheiros": {
+     "casos_ano": 29,
+     "inc100k_ano": 72.1
+    },
+    "anhanguera": {
+     "casos_ano": 61,
+     "inc100k_ano": 68.8
+    },
+    "aricanduva": {
+     "casos_ano": 85,
+     "inc100k_ano": 99.4
+    },
+    "artur-alvim": {
+     "casos_ano": 70,
+     "inc100k_ano": 70.6
+    },
+    "barra-funda": {
+     "casos_ano": 25,
+     "inc100k_ano": 148.7
+    },
+    "bela-vista": {
+     "casos_ano": 23,
+     "inc100k_ano": 31.3
+    },
+    "belem": {
+     "casos_ano": 31,
+     "inc100k_ano": 62.2
+    },
+    "bom-retiro": {
+     "casos_ano": 15,
+     "inc100k_ano": 37.6
+    },
+    "bras": {
+     "casos_ano": 24,
+     "inc100k_ano": 71.1
+    },
+    "brasilandia": {
+     "casos_ano": 325,
+     "inc100k_ano": 113.2
+    },
+    "butanta": {
+     "casos_ano": 71,
+     "inc100k_ano": 132.9
+    },
+    "cachoeirinha": {
+     "casos_ano": 417,
+     "inc100k_ano": 282.1
+    },
+    "cambuci": {
+     "casos_ano": 15,
+     "inc100k_ano": 36.4
+    },
+    "campo-belo": {
+     "casos_ano": 29,
+     "inc100k_ano": 46.1
+    },
+    "campo-grande": {
+     "casos_ano": 38,
+     "inc100k_ano": 35.3
+    },
+    "campo-limpo": {
+     "casos_ano": 205,
+     "inc100k_ano": 88.0
+    },
+    "cangaiba": {
+     "casos_ano": 59,
+     "inc100k_ano": 42.6
+    },
+    "capao-redondo": {
+     "casos_ano": 143,
+     "inc100k_ano": 47.2
+    },
+    "carrao": {
+     "casos_ano": 39,
+     "inc100k_ano": 46.0
+    },
+    "casa-verde": {
+     "casos_ano": 107,
+     "inc100k_ano": 124.6
+    },
+    "cidade-ademar": {
+     "casos_ano": 197,
+     "inc100k_ano": 67.9
+    },
+    "cidade-dutra": {
+     "casos_ano": 90,
+     "inc100k_ano": 43.9
+    },
+    "cidade-lider": {
+     "casos_ano": 105,
+     "inc100k_ano": 76.5
+    },
+    "cidade-tiradentes": {
+     "casos_ano": 1078,
+     "inc100k_ano": 444.7
+    },
+    "consolacao": {
+     "casos_ano": 28,
+     "inc100k_ano": 49.1
+    },
+    "cursino": {
+     "casos_ano": 58,
+     "inc100k_ano": 50.7
+    },
+    "ermelino-matarazzo": {
+     "casos_ano": 59,
+     "inc100k_ano": 49.2
+    },
+    "freguesia-do-o": {
+     "casos_ano": 127,
+     "inc100k_ano": 90.9
+    },
+    "grajau": {
+     "casos_ano": 164,
+     "inc100k_ano": 41.2
+    },
+    "guaianases": {
+     "casos_ano": 369,
+     "inc100k_ano": 330.6
+    },
+    "iguatemi": {
+     "casos_ano": 174,
+     "inc100k_ano": 112.0
+    },
+    "ipiranga": {
+     "casos_ano": 67,
+     "inc100k_ano": 59.2
+    },
+    "itaim-bibi": {
+     "casos_ano": 43,
+     "inc100k_ano": 44.2
+    },
+    "itaim-paulista": {
+     "casos_ano": 237,
+     "inc100k_ano": 99.4
+    },
+    "itaquera": {
+     "casos_ano": 331,
+     "inc100k_ano": 155.0
+    },
+    "jabaquara": {
+     "casos_ano": 144,
+     "inc100k_ano": 62.5
+    },
+    "jacana": {
+     "casos_ano": 155,
+     "inc100k_ano": 160.8
+    },
+    "jaguara": {
+     "casos_ano": 25,
+     "inc100k_ano": 105.2
+    },
+    "jaguare": {
+     "casos_ano": 64,
+     "inc100k_ano": 113.7
+    },
+    "jaragua": {
+     "casos_ano": 288,
+     "inc100k_ano": 131.6
+    },
+    "jardim-angela": {
+     "casos_ano": 174,
+     "inc100k_ano": 49.8
+    },
+    "jardim-helena": {
+     "casos_ano": 162,
+     "inc100k_ano": 118.3
+    },
+    "jardim-paulista": {
+     "casos_ano": 36,
+     "inc100k_ano": 39.9
+    },
+    "jardim-sao-luis": {
+     "casos_ano": 161,
+     "inc100k_ano": 53.7
+    },
+    "jose-bonifacio": {
+     "casos_ano": 156,
+     "inc100k_ano": 112.2
+    },
+    "lajeado": {
+     "casos_ano": 192,
+     "inc100k_ano": 108.0
+    },
+    "lapa": {
+     "casos_ano": 85,
+     "inc100k_ano": 127.0
+    },
+    "liberdade": {
+     "casos_ano": 21,
+     "inc100k_ano": 28.7
+    },
+    "limao": {
+     "casos_ano": 82,
+     "inc100k_ano": 102.9
+    },
+    "mandaqui": {
+     "casos_ano": 106,
+     "inc100k_ano": 96.9
+    },
+    "marsilac": {
+     "casos_ano": 8,
+     "inc100k_ano": 93.7
+    },
+    "moema": {
+     "casos_ano": 28,
+     "inc100k_ano": 31.2
+    },
+    "mooca": {
+     "casos_ano": 37,
+     "inc100k_ano": 45.8
+    },
+    "morumbi": {
+     "casos_ano": 21,
+     "inc100k_ano": 38.9
+    },
+    "parelheiros": {
+     "casos_ano": 260,
+     "inc100k_ano": 163.2
+    },
+    "pari": {
+     "casos_ano": 15,
+     "inc100k_ano": 77.1
+    },
+    "parque-do-carmo": {
+     "casos_ano": 59,
+     "inc100k_ano": 81.2
+    },
+    "pedreira": {
+     "casos_ano": 83,
+     "inc100k_ano": 50.2
+    },
+    "penha": {
+     "casos_ano": 43,
+     "inc100k_ano": 33.3
+    },
+    "perdizes": {
+     "casos_ano": 79,
+     "inc100k_ano": 68.9
+    },
+    "perus": {
+     "casos_ano": 64,
+     "inc100k_ano": 69.8
+    },
+    "pinheiros": {
+     "casos_ano": 36,
+     "inc100k_ano": 55.0
+    },
+    "pirituba": {
+     "casos_ano": 117,
+     "inc100k_ano": 68.2
+    },
+    "ponte-rasa": {
+     "casos_ano": 74,
+     "inc100k_ano": 83.0
+    },
+    "raposo-tavares": {
+     "casos_ano": 288,
+     "inc100k_ano": 264.1
+    },
+    "republica": {
+     "casos_ano": 25,
+     "inc100k_ano": 40.2
+    },
+    "rio-pequeno": {
+     "casos_ano": 281,
+     "inc100k_ano": 225.4
+    },
+    "sacoma": {
+     "casos_ano": 195,
+     "inc100k_ano": 73.1
+    },
+    "santa-cecilia": {
+     "casos_ano": 32,
+     "inc100k_ano": 36.0
+    },
+    "santana": {
+     "casos_ano": 151,
+     "inc100k_ano": 135.4
+    },
+    "santo-amaro": {
+     "casos_ano": 19,
+     "inc100k_ano": 25.6
+    },
+    "sao-domingos": {
+     "casos_ano": 73,
+     "inc100k_ano": 84.2
+    },
+    "sao-lucas": {
+     "casos_ano": 64,
+     "inc100k_ano": 44.8
+    },
+    "sao-mateus": {
+     "casos_ano": 117,
+     "inc100k_ano": 74.8
+    },
+    "sao-miguel": {
+     "casos_ano": 197,
+     "inc100k_ano": 222.1
+    },
+    "sao-rafael": {
+     "casos_ano": 60,
+     "inc100k_ano": 36.6
+    },
+    "sapopemba": {
+     "casos_ano": 134,
+     "inc100k_ano": 45.9
+    },
+    "saude": {
+     "casos_ano": 46,
+     "inc100k_ano": 34.4
+    },
+    "se": {
+     "casos_ano": 15,
+     "inc100k_ano": 55.1
+    },
+    "socorro": {
+     "casos_ano": 12,
+     "inc100k_ano": 33.8
+    },
+    "tatuape": {
+     "casos_ano": 35,
+     "inc100k_ano": 36.3
+    },
+    "tremembe": {
+     "casos_ano": 175,
+     "inc100k_ano": 76.3
+    },
+    "tucuruvi": {
+     "casos_ano": 113,
+     "inc100k_ano": 118.4
+    },
+    "vila-andrade": {
+     "casos_ano": 64,
+     "inc100k_ano": 37.4
+    },
+    "vila-curuca": {
+     "casos_ano": 209,
+     "inc100k_ano": 134.4
+    },
+    "vila-formosa": {
+     "casos_ano": 39,
+     "inc100k_ano": 41.6
+    },
+    "vila-guilherme": {
+     "casos_ano": 65,
+     "inc100k_ano": 113.1
+    },
+    "vila-jacui": {
+     "casos_ano": 170,
+     "inc100k_ano": 115.5
+    },
+    "vila-leopoldina": {
+     "casos_ano": 44,
+     "inc100k_ano": 95.8
+    },
+    "vila-maria": {
+     "casos_ano": 230,
+     "inc100k_ano": 201.4
+    },
+    "vila-mariana": {
+     "casos_ano": 50,
+     "inc100k_ano": 38.0
+    },
+    "vila-matilde": {
+     "casos_ano": 62,
+     "inc100k_ano": 58.8
+    },
+    "vila-medeiros": {
+     "casos_ano": 143,
+     "inc100k_ano": 116.8
+    },
+    "vila-prudente": {
+     "casos_ano": 43,
+     "inc100k_ano": 41.2
+    },
+    "vila-sonia": {
+     "casos_ano": 138,
+     "inc100k_ano": 111.2
+    }
+   }
+  },
+  "chikungunya": {
+   "total": 29,
+   "em_investigacao": null,
+   "anos_no_quadro": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "distritos": {
+    "agua-rasa": {
+     "casos_ano": 0
+    },
+    "alto-de-pinheiros": {
+     "casos_ano": 1
+    },
+    "anhanguera": {
+     "casos_ano": 0
+    },
+    "aricanduva": {
+     "casos_ano": 0
+    },
+    "artur-alvim": {
+     "casos_ano": 0
+    },
+    "barra-funda": {
+     "casos_ano": 0
+    },
+    "bela-vista": {
+     "casos_ano": 0
+    },
+    "belem": {
+     "casos_ano": 0
+    },
+    "bom-retiro": {
+     "casos_ano": 1
+    },
+    "bras": {
+     "casos_ano": 0
+    },
+    "brasilandia": {
+     "casos_ano": 0
+    },
+    "butanta": {
+     "casos_ano": 0
+    },
+    "cachoeirinha": {
+     "casos_ano": 0
+    },
+    "cambuci": {
+     "casos_ano": 0
+    },
+    "campo-belo": {
+     "casos_ano": 0
+    },
+    "campo-grande": {
+     "casos_ano": 0
+    },
+    "campo-limpo": {
+     "casos_ano": 0
+    },
+    "cangaiba": {
+     "casos_ano": 0
+    },
+    "capao-redondo": {
+     "casos_ano": 0
+    },
+    "carrao": {
+     "casos_ano": 0
+    },
+    "casa-verde": {
+     "casos_ano": 0
+    },
+    "cidade-ademar": {
+     "casos_ano": 0
+    },
+    "cidade-dutra": {
+     "casos_ano": 0
+    },
+    "cidade-lider": {
+     "casos_ano": 0
+    },
+    "cidade-tiradentes": {
+     "casos_ano": 0
+    },
+    "consolacao": {
+     "casos_ano": 0
+    },
+    "cursino": {
+     "casos_ano": 0
+    },
+    "ermelino-matarazzo": {
+     "casos_ano": 0
+    },
+    "freguesia-do-o": {
+     "casos_ano": 0
+    },
+    "grajau": {
+     "casos_ano": 0
+    },
+    "guaianases": {
+     "casos_ano": 1
+    },
+    "iguatemi": {
+     "casos_ano": 0
+    },
+    "ipiranga": {
+     "casos_ano": 0
+    },
+    "itaim-bibi": {
+     "casos_ano": 0
+    },
+    "itaim-paulista": {
+     "casos_ano": 0
+    },
+    "itaquera": {
+     "casos_ano": 0
+    },
+    "jabaquara": {
+     "casos_ano": 0
+    },
+    "jacana": {
+     "casos_ano": 0
+    },
+    "jaguara": {
+     "casos_ano": 0
+    },
+    "jaguare": {
+     "casos_ano": 0
+    },
+    "jaragua": {
+     "casos_ano": 0
+    },
+    "jardim-angela": {
+     "casos_ano": 0
+    },
+    "jardim-helena": {
+     "casos_ano": 0
+    },
+    "jardim-paulista": {
+     "casos_ano": 0
+    },
+    "jardim-sao-luis": {
+     "casos_ano": 0
+    },
+    "jose-bonifacio": {
+     "casos_ano": 0
+    },
+    "lajeado": {
+     "casos_ano": 0
+    },
+    "lapa": {
+     "casos_ano": 0
+    },
+    "liberdade": {
+     "casos_ano": 0
+    },
+    "limao": {
+     "casos_ano": 0
+    },
+    "mandaqui": {
+     "casos_ano": 0
+    },
+    "marsilac": {
+     "casos_ano": 0
+    },
+    "moema": {
+     "casos_ano": 0
+    },
+    "mooca": {
+     "casos_ano": 0
+    },
+    "morumbi": {
+     "casos_ano": 0
+    },
+    "parelheiros": {
+     "casos_ano": 0
+    },
+    "pari": {
+     "casos_ano": 0
+    },
+    "parque-do-carmo": {
+     "casos_ano": 0
+    },
+    "pedreira": {
+     "casos_ano": 0
+    },
+    "penha": {
+     "casos_ano": 14
+    },
+    "perdizes": {
+     "casos_ano": 0
+    },
+    "perus": {
+     "casos_ano": 0
+    },
+    "pinheiros": {
+     "casos_ano": 0
+    },
+    "pirituba": {
+     "casos_ano": 0
+    },
+    "ponte-rasa": {
+     "casos_ano": 0
+    },
+    "raposo-tavares": {
+     "casos_ano": 0
+    },
+    "republica": {
+     "casos_ano": 0
+    },
+    "rio-pequeno": {
+     "casos_ano": 0
+    },
+    "sacoma": {
+     "casos_ano": 0
+    },
+    "santa-cecilia": {
+     "casos_ano": 0
+    },
+    "santana": {
+     "casos_ano": 0
+    },
+    "santo-amaro": {
+     "casos_ano": 0
+    },
+    "sao-domingos": {
+     "casos_ano": 0
+    },
+    "sao-lucas": {
+     "casos_ano": 0
+    },
+    "sao-mateus": {
+     "casos_ano": 0
+    },
+    "sao-miguel": {
+     "casos_ano": 1
+    },
+    "sao-rafael": {
+     "casos_ano": 0
+    },
+    "sapopemba": {
+     "casos_ano": 0
+    },
+    "saude": {
+     "casos_ano": 1
+    },
+    "se": {
+     "casos_ano": 0
+    },
+    "socorro": {
+     "casos_ano": 0
+    },
+    "tatuape": {
+     "casos_ano": 0
+    },
+    "tremembe": {
+     "casos_ano": 1
+    },
+    "tucuruvi": {
+     "casos_ano": 0
+    },
+    "vila-andrade": {
+     "casos_ano": 0
+    },
+    "vila-curuca": {
+     "casos_ano": 1
+    },
+    "vila-formosa": {
+     "casos_ano": 0
+    },
+    "vila-guilherme": {
+     "casos_ano": 0
+    },
+    "vila-jacui": {
+     "casos_ano": 0
+    },
+    "vila-leopoldina": {
+     "casos_ano": 0
+    },
+    "vila-maria": {
+     "casos_ano": 7
+    },
+    "vila-mariana": {
+     "casos_ano": 1
+    },
+    "vila-matilde": {
+     "casos_ano": 0
+    },
+    "vila-medeiros": {
+     "casos_ano": 0
+    },
+    "vila-prudente": {
+     "casos_ano": 0
+    },
+    "vila-sonia": {
+     "casos_ano": 0
+    }
+   },
+   "observacao": "só casos confirmados autóctones (o boletim não traz importados nem incidência por distrito)"
+  },
+  "zika": {
+   "sem_dados_por_distrito": true,
+   "observacao": "o quadro por distrito de zika só cobre 2016–2017; sem caso autóctone desde 2018"
+  }
+ }
+}
