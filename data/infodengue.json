@@ -2,7 +2,7 @@
  "fonte": "InfoDengue (Fiocruz/FGV) — info.dengue.mat.br",
  "municipio": "São Paulo",
  "geocode": 3550308,
- "atualizado_em": "2026-12-21T14:59:45+00:00",
+ "atualizado_em": "2026-12-22T13:53:33+00:00",
  "doencas": {
   "dengue": {
    "semanas": [
@@ -1433,23 +1433,37 @@
      "nivel_nome": "laranja",
      "rt": 0.97,
      "pop": "12200180"
+    },
+    {
+     "se": 50,
+     "ano": 2026,
+     "inicio": "2026-12-13",
+     "casos": 471,
+     "casos_est": 2141,
+     "casos_est_min": 920,
+     "casos_est_max": 6404,
+     "inc100k": 17.55,
+     "nivel": 1,
+     "nivel_nome": "verde",
+     "rt": 0.98,
+     "pop": "12200180"
     }
    ],
    "atual": {
-    "se": 49,
+    "se": 50,
     "ano": 2026,
-    "inicio": "2026-12-06",
-    "casos": 473,
-    "casos_est": 2032,
-    "casos_est_min": 899,
-    "casos_est_max": 6672,
-    "inc100k": 16.66,
-    "nivel": 3,
-    "nivel_nome": "laranja",
-    "rt": 0.97,
+    "inicio": "2026-12-13",
+    "casos": 471,
+    "casos_est": 2141,
+    "casos_est_min": 920,
+    "casos_est_max": 6404,
+    "inc100k": 17.55,
+    "nivel": 1,
+    "nivel_nome": "verde",
+    "rt": 0.98,
     "pop": "12200180"
    },
-   "variacao_semana": -106
+   "variacao_semana": 109
   },
   "chikungunya": {
    "semanas": [
@@ -2880,23 +2894,37 @@
      "nivel_nome": "verde",
      "rt": 0.76,
      "pop": "12200180"
+    },
+    {
+     "se": 50,
+     "ano": 2026,
+     "inicio": "2026-12-13",
+     "casos": 1,
+     "casos_est": 8,
+     "casos_est_min": 2,
+     "casos_est_max": 24,
+     "inc100k": 0.07,
+     "nivel": 1,
+     "nivel_nome": "verde",
+     "rt": 0.74,
+     "pop": "12200180"
     }
    ],
    "atual": {
-    "se": 49,
+    "se": 50,
     "ano": 2026,
-    "inicio": "2026-12-06",
+    "inicio": "2026-12-13",
     "casos": 1,
-    "casos_est": 7,
+    "casos_est": 8,
     "casos_est_min": 2,
-    "casos_est_max": 20,
-    "inc100k": 0.06,
+    "casos_est_max": 24,
+    "inc100k": 0.07,
     "nivel": 1,
     "nivel_nome": "verde",
-    "rt": 0.76,
+    "rt": 0.74,
     "pop": "12200180"
    },
-   "variacao_semana": -1
+   "variacao_semana": 1
   },
   "zika": {
    "semanas": [],
